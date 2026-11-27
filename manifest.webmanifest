@@ -1,0 +1,14 @@
+{
+  "name": "Sonic the 4th",
+  "short_name": "Sonic 4th",
+  "description": "A classic side-scrolling Sonic fan game.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#071a37",
+  "theme_color": "#071a37",
+  "icons": [
+    { "src": "app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
